@@ -1,0 +1,10 @@
+node_modules
+dist
+.react-router
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.cache
+.npm-cache
+.shopify-cli-home
